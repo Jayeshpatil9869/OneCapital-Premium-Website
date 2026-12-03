@@ -26,25 +26,11 @@ const GALLERY_ITEMS: GalleryItem[] = [
     caption: `Collaborative moments from ${COMPANY.brandName}'s Pune headquarters — where advisory, research, and client conversations come together.`,
   },
   {
-    id: 'investor-session',
-    image: '/images/gallery/investor-session.jpeg',
-    tag: 'Investor Session',
-    title: 'Investor Session',
-    caption: 'A stage conversation on a new beginning, with the same focus on long-term wealth.',
-  },
-  {
     id: 'research-strategy-desk',
     image: '/images/gallery/research-strategy-desk.jpg',
     tag: 'Strategy Desk',
     title: 'Research & Strategy',
     caption: 'Market insight and portfolio construction work that informs investment advisory and allocation decisions.',
-  },
-  {
-    id: 'executive-client-meeting',
-    image: '/images/gallery/inside-team-gathering.jpeg',
-    tag: 'Advisory Meet',
-    title: 'Private Advisory Sessions',
-    caption: 'Discreet conversations with individuals and businesses about goals, risk, and long-term wealth planning.',
   },
   {
     id: 'wealth-headquarters',
